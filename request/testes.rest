@@ -1,0 +1,9 @@
+### Testar se a API responde
+GET http://localhost:3000/
+
+### LISTAR TODAS AS RECEITAS
+# Se o banco estiver conectado, aqui aparecerão os dados do MySQL
+GET http://localhost:3000/receitas
+
+### BUSCAR RECEITA POR ID (Exemplo: ID 1)
+GET http://localhost:3000/receitas/1+
